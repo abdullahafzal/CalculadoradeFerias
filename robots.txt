@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://calculadoradeferias.com.br/sitemap.xml
+Sitemap: https://calculodeferias.com/sitemap.xml
